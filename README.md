@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 🎓 M.S. Cybersecurity at Columbus State University (Graduated May 2026)<br>- 🔒 Focus Areas: Threat Detection, Governance, Risk, and Compliance (GRC) & SecOps<br>- 🤖 AI & Automation: Building RAG pipelines, fine-tuning LLMs, and developing autonomous compliance agents<br>- 💻 Full-Stack Experience: Strong background in Java (Spring Boot), TypeScript (Angular), and Python<br>- ⚡ Fun Fact: "Never Give Up!" (Big fan of One Piece and Monkey D. Luffy 🏴‍☠️)
+🎓 M.S. Cybersecurity at Columbus State University (Graduated May 2026)<br>🔒 Focus Areas: Threat Detection, Governance, Risk, and Compliance (GRC) & SecOps<br>🤖 AI & Automation: Building RAG pipelines, fine-tuning LLMs, and developing autonomous compliance agents<br>💻 Full-Stack Experience: Strong background in Java (Spring Boot), TypeScript (Angular), and Python<br>⚡ Fun Fact: "Never Give Up!" (Big fan of One Piece and Monkey D. Luffy 🏴‍☠️)
 
 
 ## 🌐 Socials:
@@ -11,11 +11,5 @@
 ![](https://github-readme-stats.shion.dev/api?username=YOGESHBOTCHA965&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=YOGESHBOTCHA965&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=YOGESHBOTCHA965&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=YOGESHBOTCHA965&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-[![](https://komarev.com/ghpvc/?username=YOGESHBOTCHA965&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
